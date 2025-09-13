@@ -1,0 +1,9 @@
+[submodule "luanxml"]
+	path = luanxml
+	url = https://github.com/NathanSnail/luanxml.git
+[submodule "lib/nxml"]
+	path = lib/nxml
+	url = https://github.com/NathanSnail/luanxml.git
+[submodule "lib/noita_stubs"]
+	path = lib/noita_stubs
+	url = https://github.com/NathanSnail/noita_stubs.git
